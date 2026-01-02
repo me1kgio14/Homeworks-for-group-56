@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+h4 {
+    @apply ml-4
+}
