@@ -1,0 +1,22 @@
+1.
+
+2.protocol and its types 
+    protocol is set of rules computer uses to communicate with each other:
+HTTP/HTTPS
+DNS
+TCP
+UDP
+SMTP
+POP3/IMAP
+SSH
+each types of protocol has own purpose
+
+3.request and response 
+    request made by client to server and response is answer to client request
+me (eg chrome) asking librarian (server) for book secret island (facebook) she hands me book (response)
+
+4.databases
+    we have 2 types of databases first one is called relational DB second one called nonrational DB 
+nonrelational is more flexible but that does not mean its better or something we have cases where each one is better
+relational:MySQL, PostgreSQL, Oracle
+nonrelational:MongoDB, Firebase, Redis
